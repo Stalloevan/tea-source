@@ -14,6 +14,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "2026.12.31-116",
+          "buildVersion": "116",
+          "date": "2026-12-31T08:48:17Z",
+          "localizedDescription": "Latest build.",
+          "downloadURL": "https://github.com/Stalloevan/tea-source/releases/download/v2026.12.31-116/TeaApp.ipa",
+          "size": 6387341,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "2026.12.25-115",
           "buildVersion": "115",
           "date": "2026-12-25T02:38:52Z",
@@ -370,11 +379,11 @@
         "privacy": {}
       },
       "iconURL": "https://raw.githubusercontent.com/Stalloevan/tea-source/main/icon.png",
-      "version": "2026.12.25-115",
-      "versionDate": "2026-12-25T02:38:52Z",
+      "version": "2026.12.31-116",
+      "versionDate": "2026-12-31T08:48:17Z",
       "versionDescription": "Latest build.",
-      "downloadURL": "https://github.com/Stalloevan/tea-source/releases/download/v2026.12.25-115/TeaApp.ipa",
-      "size": 6368787
+      "downloadURL": "https://github.com/Stalloevan/tea-source/releases/download/v2026.12.31-116/TeaApp.ipa",
+      "size": 6387341
     }
   ],
   "news": [],
